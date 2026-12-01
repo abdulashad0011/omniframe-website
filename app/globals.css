@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --canvas: #FAF9F6;
+  --panel-bg: rgba(255, 255, 255, 0.85);
+  --ink: #202124;
+}
+.dark {
+  --canvas: #09090B;
+  --panel-bg: rgba(18, 19, 24, 0.85);
+  --ink: #F9FAFB;
+}
+body {
+  background-color: var(--canvas);
+  color: var(--ink);
+  transition: background-color 0.2s;
+}
+.glass {
+  background: var(--panel-bg);
+  border: 1px solid rgba(218, 220, 224, 0.8);
+  box-shadow: 0 12px 40px rgba(17, 24, 39, 0.05);
+  backdrop-filter: blur(14px);
+}
+.dark .glass {
+  border-color: rgba(255, 255, 255, 0.1);
+}
